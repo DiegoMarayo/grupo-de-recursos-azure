@@ -1,0 +1,1 @@
+# grupo-de-recursos-azure
